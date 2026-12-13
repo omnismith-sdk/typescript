@@ -1,5 +1,5 @@
 
-# EntityAttributesInputValueAnyOf
+# EntityAttributesInputValueOneOf1
 
 Backfill object: the same value plus the moment it was observed, for importing history.
 
@@ -7,19 +7,19 @@ Backfill object: the same value plus the moment it was observed, for importing h
 
 Name | Type
 ------------ | -------------
-`value` | [EntityAttributesInputValueAnyOfValue](EntityAttributesInputValueAnyOfValue.md)
+`value` | [EntityAttributesInputValueOneOf1Value](EntityAttributesInputValueOneOf1Value.md)
 `updated_at` | Date
 
 ## Example
 
 ```typescript
-import type { EntityAttributesInputValueAnyOf } from '@omnismith-sdk/typescript'
+import type { EntityAttributesInputValueOneOf1 } from '@omnismith-sdk/typescript'
 
 // TODO: Update the object below with actual values
 const example = {
   "value": null,
   "updated_at": 2026-09-12T12:23:52Z,
-} satisfies EntityAttributesInputValueAnyOf
+} satisfies EntityAttributesInputValueOneOf1
 
 console.log(example)
 
@@ -28,7 +28,7 @@ const exampleJSON: string = JSON.stringify(example)
 console.log(exampleJSON)
 
 // Parse the JSON string back to an object
-const exampleParsed = JSON.parse(exampleJSON) as EntityAttributesInputValueAnyOf
+const exampleParsed = JSON.parse(exampleJSON) as EntityAttributesInputValueOneOf1
 console.log(exampleParsed)
 ```
 

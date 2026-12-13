@@ -6,9 +6,9 @@
 
 Name | Type
 ------------ | -------------
-`value` | number
-`updated_at` | Date
 `op` | string
+`value` | [EntityAttributesInputValueOneOf1Value](EntityAttributesInputValueOneOf1Value.md)
+`updated_at` | Date
 
 ## Example
 
@@ -17,9 +17,9 @@ import type { EntityAttributesInputValue } from '@omnismith-sdk/typescript'
 
 // TODO: Update the object below with actual values
 const example = {
-  "value": 1,
-  "updated_at": 2026-09-12T12:23:52Z,
   "op": null,
+  "value": null,
+  "updated_at": 2026-09-12T12:23:52Z,
 } satisfies EntityAttributesInputValue
 
 console.log(example)

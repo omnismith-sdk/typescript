@@ -1,5 +1,5 @@
 
-# EntityAttributesInputValueAnyOfValue
+# EntityAttributesInputValueOneOf1Value
 
 The value, with the same scalar rules as a plain entry; null clears the attribute.
 
@@ -11,11 +11,11 @@ Name | Type
 ## Example
 
 ```typescript
-import type { EntityAttributesInputValueAnyOfValue } from '@omnismith-sdk/typescript'
+import type { EntityAttributesInputValueOneOf1Value } from '@omnismith-sdk/typescript'
 
 // TODO: Update the object below with actual values
 const example = {
-} satisfies EntityAttributesInputValueAnyOfValue
+} satisfies EntityAttributesInputValueOneOf1Value
 
 console.log(example)
 
@@ -24,7 +24,7 @@ const exampleJSON: string = JSON.stringify(example)
 console.log(exampleJSON)
 
 // Parse the JSON string back to an object
-const exampleParsed = JSON.parse(exampleJSON) as EntityAttributesInputValueAnyOfValue
+const exampleParsed = JSON.parse(exampleJSON) as EntityAttributesInputValueOneOf1Value
 console.log(exampleParsed)
 ```
 

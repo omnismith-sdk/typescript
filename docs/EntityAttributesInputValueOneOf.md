@@ -1,5 +1,5 @@
 
-# EntityAttributesInputValueAnyOf1
+# EntityAttributesInputValueOneOf
 
 Operation object: apply an atomic operation to the stored value instead of overwriting it. Number attributes and metrics only; a never-set value counts as 0.
 
@@ -13,13 +13,13 @@ Name | Type
 ## Example
 
 ```typescript
-import type { EntityAttributesInputValueAnyOf1 } from '@omnismith-sdk/typescript'
+import type { EntityAttributesInputValueOneOf } from '@omnismith-sdk/typescript'
 
 // TODO: Update the object below with actual values
 const example = {
   "op": null,
   "value": 1,
-} satisfies EntityAttributesInputValueAnyOf1
+} satisfies EntityAttributesInputValueOneOf
 
 console.log(example)
 
@@ -28,7 +28,7 @@ const exampleJSON: string = JSON.stringify(example)
 console.log(exampleJSON)
 
 // Parse the JSON string back to an object
-const exampleParsed = JSON.parse(exampleJSON) as EntityAttributesInputValueAnyOf1
+const exampleParsed = JSON.parse(exampleJSON) as EntityAttributesInputValueOneOf
 console.log(exampleParsed)
 ```
 

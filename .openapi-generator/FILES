@@ -114,9 +114,9 @@ docs/EntityActionResponse.md
 docs/EntityApi.md
 docs/EntityAttributeValue.md
 docs/EntityAttributesInputValue.md
-docs/EntityAttributesInputValueAnyOf.md
-docs/EntityAttributesInputValueAnyOf1.md
-docs/EntityAttributesInputValueAnyOfValue.md
+docs/EntityAttributesInputValueOneOf.md
+docs/EntityAttributesInputValueOneOf1.md
+docs/EntityAttributesInputValueOneOf1Value.md
 docs/EntityFilter.md
 docs/EntityFilterValue.md
 docs/EntityResponse.md
@@ -470,9 +470,9 @@ src/models/EntityActionPresetOverviewResponse.ts
 src/models/EntityActionResponse.ts
 src/models/EntityAttributeValue.ts
 src/models/EntityAttributesInputValue.ts
-src/models/EntityAttributesInputValueAnyOf.ts
-src/models/EntityAttributesInputValueAnyOf1.ts
-src/models/EntityAttributesInputValueAnyOfValue.ts
+src/models/EntityAttributesInputValueOneOf.ts
+src/models/EntityAttributesInputValueOneOf1.ts
+src/models/EntityAttributesInputValueOneOf1Value.ts
 src/models/EntityFilter.ts
 src/models/EntityFilterValue.ts
 src/models/EntityResponse.ts
