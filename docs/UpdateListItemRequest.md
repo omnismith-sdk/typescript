@@ -9,6 +9,7 @@ Name | Type
 ------------ | -------------
 `value` | string
 `sort_order` | number
+`tone` | string
 
 ## Example
 
@@ -19,6 +20,7 @@ import type { UpdateListItemRequest } from '@omnismith-sdk/typescript'
 const example = {
   "value": Blue,
   "sort_order": 1,
+  "tone": warning,
 } satisfies UpdateListItemRequest
 
 console.log(example)

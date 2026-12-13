@@ -15,6 +15,7 @@ Name | Type
 `data_type` | number
 `template_ids` | Array&lt;string&gt;
 `reference_config` | [AttributeResponseReferenceConfig](AttributeResponseReferenceConfig.md)
+`list_items` | [Array&lt;ListItemResponse&gt;](ListItemResponse.md)
 `created_at` | Date
 `updated_at` | Date
 `deleted_at` | Date
@@ -34,6 +35,7 @@ const example = {
   "data_type": 0,
   "template_ids": null,
   "reference_config": null,
+  "list_items": null,
   "created_at": 2026-01-15T10:30Z,
   "updated_at": 2026-01-15T10:30Z,
   "deleted_at": null,

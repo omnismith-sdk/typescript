@@ -5,6 +5,7 @@ README.md
 docs/AccessTokenResponse.md
 docs/AccessTokensApi.md
 docs/ActionLayoutResponse.md
+docs/ActorResponse.md
 docs/AddInboundEndpointSecretRequest.md
 docs/AddListItemRequest.md
 docs/AggregateEntities200Response.md
@@ -25,6 +26,7 @@ docs/AttributesApi.md
 docs/AuditLogApi.md
 docs/AuditLogResponse.md
 docs/AuthApi.md
+docs/AuthorizedOAuthClientResponse.md
 docs/AutomationAction.md
 docs/AutomationAutomationsApi.md
 docs/AutomationExecutionResponse.md
@@ -69,6 +71,7 @@ docs/CreateDashboardBlockRequest.md
 docs/CreateDashboardBlockRequestConfig.md
 docs/CreateDashboardBlockRequestConfigAggregationsInner.md
 docs/CreateDashboardBlockRequestConfigFiltersInner.md
+docs/CreateDashboardBlockRequestConfigFiltersInnerValue.md
 docs/CreateDashboardRequest.md
 docs/CreateDashboardRequestConfig.md
 docs/CreateEntity201Response.md
@@ -173,6 +176,7 @@ docs/ListAccessTokens200Response.md
 docs/ListAttributeItems200Response.md
 docs/ListAttributes200Response.md
 docs/ListAuditLogs200Response.md
+docs/ListAuthorizedOAuthClients200Response.md
 docs/ListAutomationExecutions200Response.md
 docs/ListAutomationTimers200Response.md
 docs/ListAvailablePermissions200Response.md
@@ -187,6 +191,7 @@ docs/ListMarketplaceKeywords200Response.md
 docs/ListMarketplaceKeywords200ResponseDataInner.md
 docs/ListNotificationChannels200Response.md
 docs/ListOptionOverviewResponse.md
+docs/ListProjectInboundEndpoints200Response.md
 docs/ListProjectUsers200Response.md
 docs/ListProjects200Response.md
 docs/ListPushDevices200Response.md
@@ -216,6 +221,8 @@ docs/PortalUrlResponse.md
 docs/PreviewInboundMapping200Response.md
 docs/PreviewInboundMapping200ResponseItemsInner.md
 docs/PreviewInboundMappingRequest.md
+docs/ProjectInboundEndpointResponse.md
+docs/ProjectInboundEndpointResponseLastDelivery.md
 docs/ProjectResponse.md
 docs/ProjectSchemaResponse.md
 docs/ProjectUserResponse.md
@@ -331,6 +338,8 @@ docs/ValidationErrorResponseViolationsInner.md
 docs/ValidationErrorResponseViolationsInnerRule.md
 docs/WorkspaceDetailsResponse.md
 docs/WorkspaceResponse.md
+docs/WorkspaceViewFilter.md
+docs/WorkspaceViewFilterValue.md
 docs/WorkspaceViewResponse.md
 docs/WorkspaceViewResponseSort.md
 docs/WorkspacesApi.md
@@ -364,6 +373,7 @@ src/apis/index.ts
 src/index.ts
 src/models/AccessTokenResponse.ts
 src/models/ActionLayoutResponse.ts
+src/models/ActorResponse.ts
 src/models/AddInboundEndpointSecretRequest.ts
 src/models/AddListItemRequest.ts
 src/models/AggregateEntities200Response.ts
@@ -381,6 +391,7 @@ src/models/AttributeOverviewResponse.ts
 src/models/AttributeResponse.ts
 src/models/AttributeResponseReferenceConfig.ts
 src/models/AuditLogResponse.ts
+src/models/AuthorizedOAuthClientResponse.ts
 src/models/AutomationAction.ts
 src/models/AutomationExecutionResponse.ts
 src/models/AutomationExecutionResponseActionResultsInner.ts
@@ -420,6 +431,7 @@ src/models/CreateDashboardBlockRequest.ts
 src/models/CreateDashboardBlockRequestConfig.ts
 src/models/CreateDashboardBlockRequestConfigAggregationsInner.ts
 src/models/CreateDashboardBlockRequestConfigFiltersInner.ts
+src/models/CreateDashboardBlockRequestConfigFiltersInnerValue.ts
 src/models/CreateDashboardRequest.ts
 src/models/CreateDashboardRequestConfig.ts
 src/models/CreateEntity201Response.ts
@@ -516,6 +528,7 @@ src/models/ListAccessTokens200Response.ts
 src/models/ListAttributeItems200Response.ts
 src/models/ListAttributes200Response.ts
 src/models/ListAuditLogs200Response.ts
+src/models/ListAuthorizedOAuthClients200Response.ts
 src/models/ListAutomationExecutions200Response.ts
 src/models/ListAutomationTimers200Response.ts
 src/models/ListAvailablePermissions200Response.ts
@@ -530,6 +543,7 @@ src/models/ListMarketplaceKeywords200Response.ts
 src/models/ListMarketplaceKeywords200ResponseDataInner.ts
 src/models/ListNotificationChannels200Response.ts
 src/models/ListOptionOverviewResponse.ts
+src/models/ListProjectInboundEndpoints200Response.ts
 src/models/ListProjectUsers200Response.ts
 src/models/ListProjects200Response.ts
 src/models/ListPushDevices200Response.ts
@@ -557,6 +571,8 @@ src/models/PortalUrlResponse.ts
 src/models/PreviewInboundMapping200Response.ts
 src/models/PreviewInboundMapping200ResponseItemsInner.ts
 src/models/PreviewInboundMappingRequest.ts
+src/models/ProjectInboundEndpointResponse.ts
+src/models/ProjectInboundEndpointResponseLastDelivery.ts
 src/models/ProjectResponse.ts
 src/models/ProjectSchemaResponse.ts
 src/models/ProjectUserResponse.ts
@@ -667,6 +683,8 @@ src/models/ValidationErrorResponseViolationsInner.ts
 src/models/ValidationErrorResponseViolationsInnerRule.ts
 src/models/WorkspaceDetailsResponse.ts
 src/models/WorkspaceResponse.ts
+src/models/WorkspaceViewFilter.ts
+src/models/WorkspaceViewFilterValue.ts
 src/models/WorkspaceViewResponse.ts
 src/models/WorkspaceViewResponseSort.ts
 src/models/index.ts

@@ -24,7 +24,7 @@ Name | Type
 `visible_attributes` | Array&lt;string&gt;
 `group_by` | Array&lt;string&gt;
 `aggregations` | [Array&lt;UpdateDashboardBlockRequestConfigAggregationsInner&gt;](UpdateDashboardBlockRequestConfigAggregationsInner.md)
-`filters` | Array&lt;object&gt;
+`filters` | [Array&lt;CreateDashboardBlockRequestConfigFiltersInner&gt;](CreateDashboardBlockRequestConfigFiltersInner.md)
 `x` | number
 `y` | number
 `cols` | number

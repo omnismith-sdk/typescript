@@ -14,6 +14,7 @@ Name | Type
 `resource_id` | string
 `value` | string
 `author_email` | string
+`actor` | [ActorResponse](ActorResponse.md)
 `correlation_id` | string
 
 ## Example
@@ -30,6 +31,7 @@ const example = {
   "resource_id": 018b2f1b-8c1a-75b3-8000-7f0000010001,
   "value": Updated attributes: price, status,
   "author_email": demo@omnismith.io,
+  "actor": null,
   "correlation_id": corr-018b2f1b-8c1a-75b3,
 } satisfies AuditLogResponse
 

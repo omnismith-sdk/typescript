@@ -10,6 +10,7 @@ Name | Type
 `value` | string
 `sort_order` | number
 `id` | string
+`tone` | string
 
 ## Example
 
@@ -21,6 +22,7 @@ const example = {
   "value": Red,
   "sort_order": 0,
   "id": 019a6b2c-8c3a-7c2e-8b3f-6c8a1a2b3c4d,
+  "tone": danger,
 } satisfies ListItemInput
 
 console.log(example)

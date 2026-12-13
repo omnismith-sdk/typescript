@@ -8,7 +8,7 @@ Name | Type
 ------------ | -------------
 `field` | string
 `operator` | string
-`value` | string
+`value` | [CreateDashboardBlockRequestConfigFiltersInnerValue](CreateDashboardBlockRequestConfigFiltersInnerValue.md)
 `is_active` | boolean
 
 ## Example
@@ -20,7 +20,7 @@ import type { CreateDashboardBlockRequestConfigFiltersInner } from '@omnismith-s
 const example = {
   "field": status,
   "operator": eq,
-  "value": active,
+  "value": null,
   "is_active": true,
 } satisfies CreateDashboardBlockRequestConfigFiltersInner
 

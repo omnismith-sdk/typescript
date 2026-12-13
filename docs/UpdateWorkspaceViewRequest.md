@@ -8,7 +8,7 @@ Payload for updating workspace view / pane configuration
 Name | Type
 ------------ | -------------
 `name` | string
-`filters` | Array&lt;object&gt;
+`filter_groups` | Array&lt;Array&lt;WorkspaceViewFilter&gt;&gt;
 `search_string` | string
 `search_mode` | string
 `sort` | [UpdateWorkspaceViewRequestSort](UpdateWorkspaceViewRequestSort.md)
@@ -25,7 +25,7 @@ import type { UpdateWorkspaceViewRequest } from '@omnismith-sdk/typescript'
 // TODO: Update the object below with actual values
 const example = {
   "name": Telegram Channel Hub,
-  "filters": [{"field":"platform","operator":"eq","value":"telegram","is_active":true}],
+  "filter_groups": [[{"field":"platform","operator":"eq","value":"telegram","is_active":true}]],
   "search_string": manifesto,
   "search_mode": keyword,
   "sort": null,

@@ -1,7 +1,7 @@
 
 # WorkspaceViewResponse
 
-Workspace view / pane configuration including template binding, filters, search settings, and presentation modes
+Workspace view / pane configuration including template binding, filter groups, search settings, and presentation modes
 
 ## Properties
 
@@ -11,7 +11,7 @@ Name | Type
 `workspace_id` | string
 `template_id` | string
 `name` | string
-`filters` | Array&lt;object&gt;
+`filter_groups` | Array&lt;Array&lt;WorkspaceViewFilter&gt;&gt;
 `search_string` | string
 `search_mode` | string
 `sort` | [WorkspaceViewResponseSort](WorkspaceViewResponseSort.md)
@@ -33,7 +33,7 @@ const example = {
   "workspace_id": 0190a1b2-c3d4-7e8f-9a0b-1c2d3e4f5a6b,
   "template_id": 0190a1b2-c3d4-7e8f-9a0b-1c2d3e4f5a6a,
   "name": Active Gateways,
-  "filters": [{"field":"status","operator":"eq","value":"active","is_active":true}],
+  "filter_groups": [[{"field":"status","operator":"eq","value":"active","is_active":true}]],
   "search_string": gateway,
   "search_mode": keyword,
   "sort": null,

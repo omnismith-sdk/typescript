@@ -12,6 +12,7 @@ Name | Type
 `value` | string
 `entity_id` | string
 `author_email` | string
+`actor` | [ActorResponse](ActorResponse.md)
 `action_slug` | string
 
 ## Example
@@ -27,6 +28,7 @@ const example = {
   "value": 149.99,
   "entity_id": 018b2f1b-8c1a-75b3-8000-7f0000010000,
   "author_email": demo@omnismith.io,
+  "actor": null,
   "action_slug": confirm_attendance,
 } satisfies GetEntityHistory200ResponseItemsInner
 

@@ -16,6 +16,7 @@ Name | Type
 `attribute_ids` | Array&lt;string&gt;
 `attribute_slugs` | Array&lt;string&gt;
 `slug` | string
+`display_attribute_id` | string
 
 ## Example
 
@@ -33,6 +34,7 @@ const example = {
   "attribute_ids": null,
   "attribute_slugs": null,
   "slug": product_sku,
+  "display_attribute_id": null,
 } satisfies UpdateTemplateRequest
 
 console.log(example)

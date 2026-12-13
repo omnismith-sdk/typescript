@@ -16,6 +16,7 @@ Name | Type
 `attributes` | [Array&lt;TemplateResponseAttributesInner&gt;](TemplateResponseAttributesInner.md)
 `groups` | [Array&lt;TemplateGroupResponse&gt;](TemplateGroupResponse.md)
 `pinned_metric_ids` | Array&lt;string&gt;
+`display_attribute_id` | string
 `created_at` | Date
 `updated_at` | Date
 `deleted_at` | Date
@@ -36,6 +37,7 @@ const example = {
   "attributes": null,
   "groups": null,
   "pinned_metric_ids": null,
+  "display_attribute_id": 018b2f1b-8c1a-75b3-8000-7f0000010000,
   "created_at": 2026-01-15T10:30Z,
   "updated_at": 2026-01-15T10:30Z,
   "deleted_at": null,

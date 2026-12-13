@@ -9,6 +9,7 @@ Name | Type
 ------------ | -------------
 `id` | string
 `value` | string
+`tone` | string
 
 ## Example
 
@@ -19,6 +20,7 @@ import type { ListOptionOverviewResponse } from '@omnismith-sdk/typescript'
 const example = {
   "id": 019a6b2c-8c3a-7c2e-8b3f-6c8a1a2b3c4d,
   "value": Active,
+  "tone": neutral,
 } satisfies ListOptionOverviewResponse
 
 console.log(example)

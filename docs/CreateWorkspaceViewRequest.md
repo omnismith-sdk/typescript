@@ -9,7 +9,7 @@ Name | Type
 ------------ | -------------
 `template_id` | string
 `name` | string
-`filters` | Array&lt;object&gt;
+`filter_groups` | Array&lt;Array&lt;WorkspaceViewFilter&gt;&gt;
 `search_string` | string
 `search_mode` | string
 `sort` | [CreateWorkspaceViewRequestSort](CreateWorkspaceViewRequestSort.md)
@@ -27,7 +27,7 @@ import type { CreateWorkspaceViewRequest } from '@omnismith-sdk/typescript'
 const example = {
   "template_id": content_item,
   "name": Telegram Channel Hub,
-  "filters": [{"field":"platform","operator":"eq","value":"telegram","is_active":true}],
+  "filter_groups": [[{"field":"platform","operator":"eq","value":"telegram","is_active":true}]],
   "search_string": manifesto,
   "search_mode": keyword,
   "sort": null,

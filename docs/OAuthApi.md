@@ -9,7 +9,9 @@ All URIs are relative to *https://api.omnismith.io/v1*
 | [**getJwks**](OAuthApi.md#getjwks) | **GET** /.well-known/jwks.json | Get JSON Web Key Set |
 | [**getOAuthAuthorizeInfo**](OAuthApi.md#getoauthauthorizeinfo) | **GET** /oauth/authorize/info | Get OAuth Authorization Consent Screen Info |
 | [**getOAuthServerMetadata**](OAuthApi.md#getoauthservermetadata) | **GET** /.well-known/oauth-authorization-server | Get OAuth Authorization Server Metadata |
+| [**listAuthorizedOAuthClients**](OAuthApi.md#listauthorizedoauthclients) | **GET** /oauth/authorized-clients | List authorized OAuth clients for the current user |
 | [**registerOAuthClient**](OAuthApi.md#registeroauthclientoperation) | **POST** /oauth/register | Register Dynamic OAuth Client |
+| [**revokeAuthorizedOAuthClient**](OAuthApi.md#revokeauthorizedoauthclient) | **DELETE** /oauth/authorized-clients/{clientId} | Revoke all grants for an authorized OAuth client |
 | [**revokeOAuthToken**](OAuthApi.md#revokeoauthtokenoperation) | **POST** /oauth/revoke | Revoke OAuth Token |
 
 
@@ -365,6 +367,70 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
 
 
+## listAuthorizedOAuthClients
+
+> ListAuthorizedOAuthClients200Response listAuthorizedOAuthClients()
+
+List authorized OAuth clients for the current user
+
+Lists every external OAuth/MCP client that currently holds active grants or refresh tokens for the authenticated user across all projects.
+
+### Example
+
+```ts
+import {
+  Configuration,
+  OAuthApi,
+} from '@omnismith-sdk/typescript';
+import type { ListAuthorizedOAuthClientsRequest } from '@omnismith-sdk/typescript';
+
+async function example() {
+  console.log("🚀 Testing @omnismith-sdk/typescript SDK...");
+  const config = new Configuration({ 
+    // Configure HTTP bearer authorization: bearerAuth
+    accessToken: "YOUR BEARER TOKEN",
+  });
+  const api = new OAuthApi(config);
+
+  try {
+    const data = await api.listAuthorizedOAuthClients();
+    console.log(data);
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+// Run the test
+example().catch(console.error);
+```
+
+### Parameters
+
+This endpoint does not need any parameter.
+
+### Return type
+
+[**ListAuthorizedOAuthClients200Response**](ListAuthorizedOAuthClients200Response.md)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: `application/json`
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Active authorized OAuth clients for the authenticated user |  -  |
+| **401** | Unauthorized |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
+
+
 ## registerOAuthClient
 
 > RegisterOAuthClient201Response registerOAuthClient(registerOAuthClientRequest)
@@ -429,6 +495,79 @@ No authorization required
 |-------------|-------------|------------------|
 | **201** | Client registered successfully |  -  |
 | **400** | Invalid client registration parameters |  -  |
+
+[[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
+
+
+## revokeAuthorizedOAuthClient
+
+> revokeAuthorizedOAuthClient(clientId)
+
+Revoke all grants for an authorized OAuth client
+
+Revokes all active refresh tokens and invalidates unused authorization codes issued to the specified OAuth client for the authenticated user.
+
+### Example
+
+```ts
+import {
+  Configuration,
+  OAuthApi,
+} from '@omnismith-sdk/typescript';
+import type { RevokeAuthorizedOAuthClientRequest } from '@omnismith-sdk/typescript';
+
+async function example() {
+  console.log("🚀 Testing @omnismith-sdk/typescript SDK...");
+  const config = new Configuration({ 
+    // Configure HTTP bearer authorization: bearerAuth
+    accessToken: "YOUR BEARER TOKEN",
+  });
+  const api = new OAuthApi(config);
+
+  const body = {
+    // string | OAuth client identifier to revoke
+    clientId: omni_client_0195a8f2c3e471238000000000000001,
+  } satisfies RevokeAuthorizedOAuthClientRequest;
+
+  try {
+    const data = await api.revokeAuthorizedOAuthClient(body);
+    console.log(data);
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+// Run the test
+example().catch(console.error);
+```
+
+### Parameters
+
+
+| Name | Type | Description  | Notes |
+|------------- | ------------- | ------------- | -------------|
+| **clientId** | `string` | OAuth client identifier to revoke | [Defaults to `undefined`] |
+
+### Return type
+
+`void` (Empty response body)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: `application/json`
+
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **204** | OAuth client grants revoked |  -  |
+| **401** | Unauthorized |  -  |
+| **404** | Not Found |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
 

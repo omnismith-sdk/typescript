@@ -11,6 +11,7 @@ Name | Type
 `attribute_id` | string
 `value` | string
 `sort_order` | number
+`tone` | string
 
 ## Example
 
@@ -23,6 +24,7 @@ const example = {
   "attribute_id": 018b2f1b-8c1a-75b3-8000-7f0000010000,
   "value": Red,
   "sort_order": 0,
+  "tone": neutral,
 } satisfies ListItemResponse
 
 console.log(example)
